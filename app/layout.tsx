@@ -24,6 +24,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        {/* accessibility menu + skip link + statement link (a11y-kit) */}
+        {/* eslint-disable-next-line @next/next/no-sync-scripts */}
+        <script src="/a11y.js" data-site="NewChemi" data-lang="en" />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
